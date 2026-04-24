@@ -1,0 +1,60 @@
+{
+  "companies": [
+    {
+      "companyId": 91001,
+      "companyName": "yogasimman",
+      "companyUrl": "yogasimman.local",
+      "ownerUserId": 1001,
+      "createdAt": "2026-04-18T00:00:00.000Z"
+    }
+  ],
+  "users": [
+    {
+      "userId": 1001,
+      "userEmail": "ryogasimman@gmail.com",
+      "userName": "Yogasimman",
+      "userType": "Owner",
+      "userStatus": "Active",
+      "companyId": 91001,
+      "loginType": "EMAIL",
+      "signupType": "EMAIL",
+      "createdAt": "2026-04-18T00:00:00.000Z"
+    },
+    {
+      "userId": 1002,
+      "userEmail": "regression.test@example.com",
+      "userName": "Local Admin User",
+      "userType": "Admin",
+      "userStatus": "Active",
+      "companyId": 91001,
+      "loginType": "EMAIL",
+      "signupType": "EMAIL",
+      "createdAt": "2026-04-18T09:11:06.295Z"
+    },
+    {
+      "userId": 1003,
+      "userEmail": "regression.fix@example.com",
+      "userName": "Local Admin User",
+      "userType": "Admin",
+      "userStatus": "Active",
+      "companyId": 91001,
+      "loginType": "EMAIL",
+      "signupType": "EMAIL",
+      "createdAt": "2026-04-18T09:15:21.586Z"
+    },
+    {
+      "userId": 1004,
+      "userEmail": "regression.chain.1776503926@example.com",
+      "userName": "Local Admin User",
+      "userType": "Admin",
+      "userStatus": "Active",
+      "companyId": 91001,
+      "loginType": "EMAIL",
+      "signupType": "EMAIL",
+      "createdAt": "2026-04-18T09:18:46.236Z"
+    }
+  ],
+  "meta": {
+    "createdAt": "2026-04-18T00:00:00.000Z"
+  }
+}

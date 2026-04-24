@@ -1,0 +1,17 @@
+{
+  "name": "authendiation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local JWT + JWKS auth service for testing",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "jose": "^5.9.6",
+    "multer": "^1.4.5-lts.2"
+  }
+}
